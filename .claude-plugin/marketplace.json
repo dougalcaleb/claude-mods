@@ -1,0 +1,8 @@
+{
+  "name": "claude-mods",
+  "description": "Personal Claude Code mods",
+  "owner": { "name": "dougalcaleb" },
+  "plugins": [
+    { "name": "usage", "source": "./usage", "description": "Always-visible band above the prompt showing session (5h) and weekly plan usage" }
+  ]
+}
