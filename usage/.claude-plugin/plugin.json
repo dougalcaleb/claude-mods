@@ -1,1 +1,1 @@
-{ "name": "usage", "version": "0.1.0", "description": "Always-visible band above the prompt showing session (5h) and weekly plan usage", "types": "./types/index.d.ts" }
+{ "name": "usage", "version": "0.1.5", "description": "Always-visible band above the prompt showing session (5h) and weekly plan usage", "types": "./types/index.d.ts" }

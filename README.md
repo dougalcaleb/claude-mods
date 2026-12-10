@@ -5,7 +5,7 @@ its own folder and is listed in `.claude-plugin/marketplace.json`.
 
 | Mod | What it does |
 | --- | --- |
-| [`usage`](usage/) | A band above the prompt with SVG bars for session (5-hour) and weekly plan usage, the percentage used, and when each window resets. Falls back to a text bar in the terminal. |
+| [`usage`](usage/) | A one-line band above the prompt for session (5-hour) and weekly plan usage: an orange bar, the percentage used (green, yellow from 70%, red from 90%), and a short reset time. |
 
 ## Install
 
